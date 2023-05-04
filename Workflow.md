@@ -15,11 +15,11 @@ Tools:
 
 Zumito's main tools for our development workflow include:
 
-* GitHub Projects: We use GitHub Projects to manage our Kanban boards and track the progress of tasks and features.
-* GitHub Source Control: Our team uses GitHub for version control, pull requests, and code reviews.
-* GitHub Workflow for CI/CD: We have set up a GitHub Workflow to enable continuous integration and deployment to our server infrastructure.
-* Caprover for Server Infrastructure: We use Caprover to manage our server infrastructure and deployments.
-* Discord for Communication: Our team uses Discord for communication and collaboration.
+* **GitHub Projects**: We use GitHub Projects to manage our Kanban boards and track the progress of tasks and features.
+* **GitHub Source Control**: Our team uses GitHub for version control, pull requests, and code reviews.
+* **GitHub CI/CD Workflow**: We have set up a GitHub Workflow to enable continuous integration and deployment to our server infrastructure.
+* **Caprover**: We use Caprover to manage our server infrastructure and deployments.
+* **Discord**: Our team uses Discord for communication and collaboration.
 
 Conclusion:
 
